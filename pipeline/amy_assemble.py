@@ -42,13 +42,19 @@ ROTATION LOG - check this before picking a clip:
     11/19        folder 4, brunette 1b part 1
     11/21        folder 2, 2a part 2
     11/23        folder 5, bob cut 1a part 1   (part 2 starts at 4.65s)
+    11/29        folder 5, bob cut 1a part 2   (--start 4.65 --y 0.64)
 
 STAY ON ONE CREATOR UNTIL HER CLIPS RUN OUT. Avi, 2026-11-23: "we can keep
 using same girl till it's exhausted."
 
-CURRENT CREATOR: folder 5, "bob cut". Next clip is 1a PART 2, starting at
-4.65s. Work her folder in order, and only move to another creator when she
+CURRENT CREATOR: folder 5, "bob cut". 1a is now spent, both halves. Next
+clip is 1b (1pdyg7vlRUp0WAlQQcf_acDoe7W71kxuE). Work her folder in order -
+1b, 1c, then 1i / 1L / 1r / 1t - and only move to another creator when she
 has nothing left.
+
+--y 0.64 is right for this creator. She is framed closer than creator 3, so
+the series default of 0.57 puts the overlay across her mouth; 0.64 lands it
+at the collar. Verified on 11/29 by pulling frames at 1.5s and 4.0s.
 
 HOW THIS RULE GOT HERE, BECAUSE IT HAS FLIPPED ONCE ALREADY
   * 2026-10-27, Avi: "Start with 3 in order. Don't slip around." Read as
