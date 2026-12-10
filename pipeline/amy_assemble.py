@@ -177,12 +177,38 @@ CLIP_IDS = {
     "black hair 3j.MOV": "1Zy_hShwasSR_Mmn5ScYVkLcPVJPVzrAn",
 }
 
-# The bed track. It was hardcoded to week-5 and so went out on three Amy
-# reels in a row before Avi caught it on 2026-11-08: "don't use the same
-# music you have been for the past 3 reels. Use something upbeat." Pass
-# --music on every build and check what the last post used first; the
-# no-repeat rule in the concept log applies to this account too.
-MUSIC_DEFAULT = "sketchbook-2024-08-01.ogg"   # playful/energetic, 128bpm
+# THE BED TRACK IS PINNED ON THIS ACCOUNT. Do not rotate it here.
+#
+# Avi, 2026-12-09, on the 11/24 Instagram reel (1,519 views - this account's
+# best): "let's use the same audio as this one more times it's great. Some
+# piano notes in the beginning." He identified it as #1 off an audition reel
+# of all 13 beds. It is ludum-dare-30-05: a sparse solo-piano opening, and
+# measurably the odd one out in the library (4% of its energy above 5kHz and
+# 8 onsets in the first four seconds, against 16-19% and 27-36 for the
+# full-band tracks).
+#
+# THIS DELIBERATELY NARROWS AN EARLIER RULE, it does not cancel it.
+# On 2026-11-08 week-5 was hardcoded here and went out on three Amy reels
+# running, and Avi caught it: "don't use the same music you have been for
+# the past 3 reels. Use something upbeat." That complaint was about three
+# posts that felt identical by accident, and about all four accounts drifting
+# into one sound. A pinned signature bed on ONE account is a different thing.
+# So:
+#   * Amy       - pinned to the track below. Repetition is the point.
+#   * DL / Omni - keep rotating. make_*_reel.py each name their own TRACK and
+#                 say why; the no-repeat rule still governs those.
+# If Avi ever says the Amy posts are starting to sound samey, that is the
+# signal this pin has outlived itself - not a reason to quietly rotate.
+#
+# MUSIC LOG - fill this in on every Amy build.
+# The builder takes the track as a CLI argument and nothing used to record
+# what shipped, which is why nobody could answer "what was on the 11/24 post"
+# on 12/09 - not Avi (the bed is muxed in, so Instagram shows it as "Original
+# audio"), and not the repo. Hence this log.
+#   11/24  ludum-dare-30-05        (confirmed by Avi 12/09 from the audition)
+#   ...    earlier builds unrecorded; the gap is why this log exists
+#   12/09  ludum-dare-30-05        pinned as the default from here
+MUSIC_DEFAULT = "ludum-dare-30-05.ogg"   # solo piano intro; PINNED, see above
 MUSIC_VOL = 0.55          # sits under the CTA's own voiceover without burying it
 SPLIT_THRESHOLD = 7.0     # seconds; at or above this the clip becomes two posts
 
@@ -332,8 +358,10 @@ def main():
                          "posting any clip from a creator you have not used.")
     ap.add_argument("--music", default=None,
                     help="bed track filename in assets/audio, or a full path. "
-                         f"Defaults to {MUSIC_DEFAULT}. Pick one the last few "
-                         "posts did not use.")
+                         f"Defaults to {MUSIC_DEFAULT}, which is PINNED on "
+                         "this account - see the MUSIC LOG above. Only pass "
+                         "this if Avi asks for a different bed, and record it "
+                         "in that log.")
     ap.add_argument("--no-music", action="store_true",
                     help="ship with no bed track, keeping only the CTA's own "
                          "voiceover. The reaction half is silent because those "
