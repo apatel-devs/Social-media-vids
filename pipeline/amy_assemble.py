@@ -245,6 +245,7 @@ def build(clip, cta, cap_png, out, start=0.0, end=None, work=pathlib.Path("."),
     # all, keeping only the CTA's own audio. The two are deliberately separate
     # so that forgetting --music can never silently ship a track-free cut.
     music = None if no_music else (music or (REPO / "assets" / "audio" / MUSIC_DEFAULT))
+    import audio_policy; audio_policy.check(music)
     react = work / "_react.mp4"
     # No transpose: the rotation metadata is applied for us.
     cut = ["-ss", str(start)] + (["-to", str(end)] if end else [])

@@ -7,6 +7,9 @@ A = pathlib.Path(__file__).resolve().parent.parent / "assets"
 # Upbeat but not the hype track - this one is a joke that turns serious, and
 # week-6 (140bpm) would make it read as a rant. week-5 has not shipped on
 # Dharma Lock and is melodic rather than driving.
+# RETIRED 2026-12-09 (Avi: "Never use 2, 6, 12 ever again"). This module
+# is kept as the record of a post that already shipped; it will now abort
+# if re-run. Do not copy this TRACK line - see pipeline/audio_policy.py.
 TRACK = "week-5---seven-reasons-why-melody.ogg"
 
 SLIDES = [

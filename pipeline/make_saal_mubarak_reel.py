@@ -4,6 +4,9 @@ import dl_reel as R, saal_mubarak_content as L
 from _guard import preflight
 preflight()
 A = pathlib.Path(__file__).resolve().parent.parent / "assets"
+# RETIRED 2026-12-09 (Avi: "Never use 2, 6, 12 ever again"). This module
+# is kept as the record of a post that already shipped; it will now abort
+# if re-run. Do not copy this TRACK line - see pipeline/audio_policy.py.
 TRACK = "ludum-dare-30-08.ogg"   # upbeat; week-6 and sketchbook both ran this week
 
 SLIDES = [

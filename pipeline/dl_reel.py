@@ -250,6 +250,7 @@ def join(clips, out):
 
 
 def music(video, track, out, volume=0.6, fade=1.0):
+    import audio_policy; audio_policy.check(track)
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries",
                               "format=duration", "-of", "csv=p=0", str(video)],
                              capture_output=True, text=True,
