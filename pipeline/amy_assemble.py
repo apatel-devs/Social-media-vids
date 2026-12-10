@@ -97,10 +97,36 @@ THE RULES THIS ENCODES (from the account's standing notes)
 * The CTA is never cut down. Avi: it may be sped up or left exactly as is.
   It ships here exactly as is, INCLUDING ITS OWN AUDIO, which is why the
   music is a bed underneath rather than a replacement.
-* AUDIO POLICY, CHANGED 2026-11-23. The TikTok cut now ships with NO bed
-  track (--no-music) and goes out as a TikTok DRAFT, so Avi adds a trending
-  sound in the app - the same deal Omni has always had. The Instagram cut
-  keeps a music bed.
+* AUDIO POLICY, CHANGED AGAIN 2026-12-09. BOTH cuts now ship with the bed
+  track and BOTH publish directly. No more TikTok drafts on this account.
+
+  Avi, 2026-12-09: "Post tiktok too not a draft form now on. For Amy."
+
+  So build ONE cut (no --no-music) and send the same file to Instagram and
+  TikTok with tiktok.draft false. Do not build a silent TikTok cut: posted
+  directly it would go out with silence over the whole reaction half and
+  only the CTA voiceover at the end, which is worse than either a bed or a
+  trending sound.
+
+  WHY THE DRAFT ROUTE IS DEAD. It was costing posts. Drafts land in the
+  TikTok Inbox, not Profile > Drafts, they expire after about seven days,
+  and Post Bridge cannot see a draft that was published by hand - TikTok
+  issues a new video id that never links back. Between 11/23 and 11/30 four
+  Amy drafts went out and NONE of them appears in analytics. On 12/07 that
+  was misread here as the account having gone dark since 11/21; a screenshot
+  Avi sent on 12/09 proved at least one had in fact been published. Either
+  way the account was unmeasurable, which is reason enough on its own.
+
+  WHAT THIS TRADES AWAY: trending audio on TikTok, which is a real ranking
+  signal there. The trade is deliberate - reliability and measurability beat
+  it, and as of 12/09 this account has a pinned bed Avi picked himself off
+  its best post (see MUSIC LOG). If he ever wants a trending sound on a
+  particular post, build that one with --no-music and draft true as a
+  one-off, and say so in the rotation log.
+
+  Instagram could never get trending audio anyway: this account is connected
+  by Instagram login, not Facebook login, so supports_instagram_music is
+  false and platform_configurations.instagram.audio_id is rejected.
 
   Why: he asked for a gasp / "oh my god" over the reaction half. Generated
   SFX was tried and rejected (Mirelo, 11/21 and 11/23 - it is a sound-effects
