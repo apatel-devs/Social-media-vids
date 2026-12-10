@@ -45,15 +45,16 @@ ROTATION LOG - check this before picking a clip:
     11/29        folder 5, bob cut 1a part 2   (--start 4.65 --y 0.64)
     11/30        folder 5, bob cut 1b part 1   (--end 4.05 --y 0.64)
     12/07        folder 5, bob cut 1b part 2   (--start 4.05 --y 0.64)
+    12/09        folder 5, bob cut 1c part 1   (--end 3.93 --y 0.64)
 
 STAY ON ONE CREATOR UNTIL HER CLIPS RUN OUT. Avi, 2026-11-23: "we can keep
 using same girl till it's exhausted."
 
-CURRENT CREATOR: folder 5, "bob cut". 1a and 1b are both spent, both
-halves each. Next is 1c (17rC-gbPaIah7l1LqOBFqVeoNoDAgaSsc) - probe its
-duration first and split at the midpoint if it runs >=7s, as 1b did. After
-1c: 1i / 1L / 1r / 1t. Only move to another creator when she has nothing
-left.
+CURRENT CREATOR: folder 5, "bob cut". 1a and 1b are spent, both halves
+each. 1c runs 7.867s so it split too: part 1 shipped 12/09, and part 2
+starts at 3.93s. After 1c: 1i / 1L / 1r / 1t - probe each before building,
+since all three clips so far have been over the 7s threshold. Only move to
+another creator when she has nothing left.
 
 --y 0.64 is right for this creator. She is framed closer than creator 3, so
 the series default of 0.57 puts the overlay across her mouth; 0.64 lands it
@@ -208,6 +209,7 @@ CLIP_IDS = {
 #   11/24  ludum-dare-30-05        (confirmed by Avi 12/09 from the audition)
 #   ...    earlier builds unrecorded; the gap is why this log exists
 #   12/09  ludum-dare-30-05        pinned as the default from here
+#   12/09  ludum-dare-30-05        "ok this one's staying" (1c part 1)
 MUSIC_DEFAULT = "ludum-dare-30-05.ogg"   # solo piano intro; PINNED, see above
 MUSIC_VOL = 0.55          # sits under the CTA's own voiceover without burying it
 SPLIT_THRESHOLD = 7.0     # seconds; at or above this the clip becomes two posts
