@@ -46,15 +46,24 @@ ROTATION LOG - check this before picking a clip:
     11/30        folder 5, bob cut 1b part 1   (--end 4.05 --y 0.64)
     12/07        folder 5, bob cut 1b part 2   (--start 4.05 --y 0.64)
     12/09        folder 5, bob cut 1c part 1   (--end 3.93 --y 0.64)
+    12/10        folder 5, bob cut 1c part 2   (--start 3.93 --y 0.64)
 
 STAY ON ONE CREATOR UNTIL HER CLIPS RUN OUT. Avi, 2026-11-23: "we can keep
 using same girl till it's exhausted."
 
-CURRENT CREATOR: folder 5, "bob cut". 1a and 1b are spent, both halves
-each. 1c runs 7.867s so it split too: part 1 shipped 12/09, and part 2
-starts at 3.93s. After 1c: 1i / 1L / 1r / 1t - probe each before building,
-since all three clips so far have been over the 7s threshold. Only move to
-another creator when she has nothing left.
+CURRENT CREATOR: folder 5, "bob cut". 1a, 1b and 1c are all spent, both
+halves each. Next is 1i - probe it before building, since all three clips
+so far have been over the 7s threshold. After 1i: 1L / 1r / 1t. Only move
+to another creator when she has nothing left.
+
+WHEN TWO HALVES GO OUT CLOSE TOGETHER, CHANGE THE OVERLAY. Avi asked on
+12/09 for part 2 the next day, so 1c's halves shipped about 18 hours apart.
+Two halves of one take are the most similar pair this account can produce -
+same creator, outfit, room, framing - and three posts that LOOKED identical
+is exactly what he objected to on 11/23. Part 1 ran "Okay so my phone stays
+LOCKED until I pray to Bhagwan"; part 2 ran "And no, there's no skip button.
+That's kind of the point", which reads as a continuation rather than a
+repeat. Do the same whenever halves land within a day or two of each other.
 
 --y 0.64 is right for this creator. She is framed closer than creator 3, so
 the series default of 0.57 puts the overlay across her mouth; 0.64 lands it
@@ -236,6 +245,7 @@ CLIP_IDS = {
 #   ...    earlier builds unrecorded; the gap is why this log exists
 #   12/09  ludum-dare-30-05        pinned as the default from here
 #   12/09  ludum-dare-30-05        "ok this one's staying" (1c part 1)
+#   12/10  ludum-dare-30-05        "no skip button" (1c part 2)
 MUSIC_DEFAULT = "ludum-dare-30-05.ogg"   # solo piano intro; PINNED, see above
 MUSIC_VOL = 0.55          # sits under the CTA's own voiceover without burying it
 SPLIT_THRESHOLD = 7.0     # seconds; at or above this the clip becomes two posts
