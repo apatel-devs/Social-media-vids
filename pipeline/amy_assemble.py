@@ -29,7 +29,22 @@ Drive folder 1igdcapsIM3DrAaYfGI0zzK0ur6NAVvJi, holds subfolders
     2a unexplored    1oerr4-64M7Df7Xl_bpHgD0_VuAYhaZqW
     3  "black hair"  1xIZ4QYAQwHQRBP1MxWeGmqrOdQhHPHqS   (3a - 3j)
     4  "brunette"    1dTt6b76pvJkOGat2JfJRKpYfJRR32urW   (1a - 1w, 23 clips)
-    5  "bob cut"     1j_b7qW38xAKrWRO6KicnwoAUYurOVftl   (1a - 1t+)
+    5  "bob cut"     1j_b7qW38xAKrWRO6KicnwoAUYurOVftl   (1a - 1u, 21 clips)
+
+FOLDER 5 FILE IDS, listed in full on 2026-12-11 so nobody has to query
+Drive for them again. Only 1a/1b/1c were ever written down, and building
+1i on 12/11 needed a folder listing to find it.
+    1a 1WWF8txeKaS7Xr_W9cvQXWhy-NRRTKwG6   1L 19lOYvUkrYEYkcpMqLOWDHkJMMPsJiR2l
+    1b 1pdyg7vlRUp0WAlQQcf_acDoe7W71kxuE   1M 1e6M1IGMY3mXZ0qV6xBm1dQDeaWgk5GaW
+    1c 17rC-gbPaIah7l1LqOBFqVeoNoDAgaSsc   1n 1zy80smtKcZofmhD2hCtojpb3ZkuS8Vne
+    1d 1fLwqs8RyUlcwDEhorduTcnGsz0a22n6e   1o 1Nr0Ta9eHgnEI9OsOcj3CfEtqT60ycYKd
+    1e 1dEfPCTx7oZBK-pw9Ng7q1MKrI8QXB7uT   1p 1CLHx9uLWewt4RvqbzbsQgaQcfEt-vVXR
+    1f 1GE6dx-xW0N3UJlHE5uvsAz-QP2iVv9qv   1q 11XOrME0K-bav9DuEutsxW7OF1GkPTwj4
+    1g 1tY1a55g7Pq4ddkq0WsYAy6XewQBYC8kK   1r 1a3uxWEwFblCio4gZ-LVFiCmngh4zbz7A
+    1h 1lz31PQIbollEBvwYQAfD0POr0XT7dowV   1s 1NQNXUf7Vmzw4fiPAMrpYd-SM-xygeec2
+    1i 1oHaxvj-zTE-A3Yl-pKUkhQBp3T06KqDP   1t 1d3EW1N0FI8memZ7d3JxUcKbb6GiJOfrM
+    1j 1gmEMMVHZvNyyEJWXXj6WUscwFCVBHj8Q   1u 16a47ijllsgVVVxRnFrHVkDext7vqNbGg
+    1k 1VY9j0BgHBd7Jo5lLtmrg5iOa65GiFGLU
        - fifth woman, lighter hair, striped top, indoors. Framed close
          like creator 4, so the overlay needs --y 0.64; the default 0.57
          lands on her chin.
