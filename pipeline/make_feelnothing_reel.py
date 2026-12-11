@@ -44,6 +44,6 @@ if __name__ == "__main__":
     for i, (h, d) in enumerate(SLIDES, 1):
         p = R.OUT / f"fn{i}.mp4"; R.clip(h, p, d); clips.append(p); print("clip", i)
     joined = R.join(clips, R.OUT / "_fn_silent.mp4")
-    R.music(joined, R.REPO / "assets" / "audio" / TRACK,
+    R.music(joined, R._REPO / "assets" / "audio" / TRACK,
             R.OUT / "dharmalock_feelnothing_IG.mp4")
     print("done")

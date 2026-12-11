@@ -50,6 +50,6 @@ if __name__ == "__main__":
         print("stills")
     else:
         silent = K.record(html, K.OUT / "_fn_omni_silent.mp4")
-        R.music(pathlib.Path(silent), R.REPO / "assets" / "audio" / TRACK,
+        R.music(pathlib.Path(silent), R._REPO / "assets" / "audio" / TRACK,
                 K.OUT / "omnipeace_feelnothing.mp4")
         print("recorded with audio 1")
