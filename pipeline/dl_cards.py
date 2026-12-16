@@ -144,10 +144,24 @@ body:not(.go) *{{animation-play-state:paused !important;}}
 """
 
 
-def _hdr():
-    return (f"<div class='hdr'><img src='{ICON}'>"
-            f"<span class='nm'>DHARMA LOCK</span>"
-            f"<span class='hd'>@dharmalockapp</span></div>")
+def _hdr(brand=None):
+    """brand: None for the Dharma Lock header, or (name, handle, show_icon).
+
+    Added 2026-12-15 so @expandHinduism can borrow this card layout without
+    the Dharma Lock lockup on it. That account's whole premise is that
+    Dharma Lock is somebody else's app ("No. 1 isn't mine"), so branded
+    cards there would blow its cover. Defaults are unchanged, which is why
+    the committed goldens still match.
+    """
+    if brand is None:
+        return (f"<div class='hdr'><img src='{ICON}'>"
+                f"<span class='nm'>DHARMA LOCK</span>"
+                f"<span class='hd'>@dharmalockapp</span></div>")
+    name, handle, show_icon = brand
+    icon = f"<img src='{ICON}'>" if show_icon else ""
+    return (f"<div class='hdr'>{icon}"
+            f"<span class='nm'>{name}</span>"
+            f"<span class='hd'>{handle}</span></div>")
 
 
 def _shell(h, bg, body, extra=""):
@@ -155,7 +169,7 @@ def _shell(h, bg, body, extra=""):
             f"</style></head><body>{body}</body></html>")
 
 
-def hook_card(chip, head_lines, body_lines, pill, sub=None, h=H_CARD):
+def hook_card(chip, head_lines, body_lines, pill, sub=None, h=H_CARD, brand=None):
     """head_lines: list of (text, is_rust)."""
     head = "".join(
         f"<div class='{'o' if o else ''}'>{t}</div>" for t, o in head_lines)
@@ -172,14 +186,14 @@ def hook_card(chip, head_lines, body_lines, pill, sub=None, h=H_CARD):
              f"<div class='head an' style='animation-delay:.18s'>{head}</div>"
              f"{subhtml}</div>")
     return _shell(h, CREAM,
-                  f"{_hdr()}<div class='card af'>"
+                  f"{_hdr(brand)}<div class='card af'>"
                   f"<div class='tcrop'><img src='{TEMPLE}'></div>{inner}</div>"
                   f"<div class='body an' style='animation-delay:.42s'>{body}</div>"
                   f"<div class='pillwrap an' style='animation-delay:.52s'>"
                   f"<span class='pill'>{pill}</span></div>", extra)
 
 
-def reflection_card(chip, quote_lines, h=H_CARD):
+def reflection_card(chip, quote_lines, h=H_CARD, brand=None):
     q = "".join(f"<div>{l}</div>" for l in quote_lines)
     card_bottom = 997 if h == H_CARD else 1180
     mid = (212 + card_bottom) // 2
@@ -189,7 +203,7 @@ def reflection_card(chip, quote_lines, h=H_CARD):
             transform:translateY(-50%);z-index:2;}}
     """
     return _shell(h, CREAM,
-                  f"{_hdr()}<div class='card af'>"
+                  f"{_hdr(brand)}<div class='card af'>"
                   f"<div class='tcrop'><img src='{TEMPLE}'></div>"
                   f"<div class='inner'><span class='chip an'>{chip}</span></div>"
                   f"<div class='qwrap'><div class='an' style='animation-delay:.22s'>"
