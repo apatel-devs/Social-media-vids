@@ -63,13 +63,16 @@ ROTATION LOG - check this before picking a clip:
     12/09        folder 5, bob cut 1c part 1   (--end 3.93 --y 0.64)
     12/10        folder 5, bob cut 1c part 2   (--start 3.93 --y 0.64)
     12/11        folder 5, bob cut 1i          (6.93s, no split, --y 0.64)
-    12/16        folder 5, bob cut 1L          (--y 0.64)
+    12/16        folder 5, bob cut 1L part 1   (7.26s; --end 3.6325 --y 0.64)
 
 STAY ON ONE CREATOR UNTIL HER CLIPS RUN OUT. Avi, 2026-11-23: "we can keep
 using same girl till it's exhausted."
 
 CURRENT CREATOR: folder 5, "bob cut". 1a, 1b and 1c are all spent, both
-halves each. 1i and 1L are spent too. Next is 1r, then 1t - probe each
+halves each. 1i is spent. 1L is HALF spent: part 1 went out 12/16, part 2
+(--start 3.6325 --y 0.64) is built but unposted and is next up - change
+the overlay line, it must not read as the same post twice. Then 1r, 1t -
+probe each
 before building, since most clips here have been over the 7s threshold. Only move
 to another creator when she has nothing left.
 
