@@ -31,6 +31,18 @@ W, H = 1080, 1920
 FPS = 25
 D_HOOK, D_SLIDE = 2.84, 4.20
 
+# COVER FRAME - ALWAYS SET IT. 2026-12-21.
+# Instagram posts from this builder MUST carry
+# platform_configurations.instagram.video_cover_timestamp_ms = 1500.
+# The hook's elements animate in at .14s / .46s / .66s with ~.55s
+# transitions, so the slide is not fully composed until roughly 1.2s.
+# Frame 0 is a BLANK WHITE PAGE with only the header bar on it - verified
+# 2026-12-21 by pulling frame 0 off a finished file. That blank frame is
+# what Instagram used as the thumbnail on every reel posted through Post
+# Bridge, which is a strong candidate for why @dharmalockapp's Instagram
+# reels sat at 9-15 views while Amy's did 1,200+. 1500ms is clear of both
+# the entrance animations and the crossfade out at D_HOOK.
+
 INK = "#18120D"
 RUST = "#C1440E"
 MUTED = "#8A8178"

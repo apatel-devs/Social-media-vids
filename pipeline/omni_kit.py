@@ -31,6 +31,23 @@ Timeline, measured at 10Hz off the reference:
   6.20-12.0  hold
 
 Ships SILENT — Avi adds a trending sound and posts natively.
+
+COVER FRAME — ALWAYS SET IT. 2026-12-21.
+Every post from this kit MUST go out with video_cover_timestamp_ms = 4900,
+on BOTH instagram and tiktok in platform_configurations.
+
+Why: the locked preview - struck line, correction, reframe, then the
+blurred vault under the lock and TAP TO UNLOCK - is this account's whole
+visual identity on the grid. It is only composed between 4.40s (vault has
+faded in, still blurred) and 5.50s (blur starts lifting). 4.9s sits in the
+middle of that window.
+
+At 0.0s the frame is a nearly blank page with the struck line alone, and
+that is the frame Instagram and TikTok pick when nothing tells them
+otherwise. Avi caught this on 2026-12-21 from his own IG grid: the posts he
+published natively, choosing covers by hand, show the full locked preview;
+every post routed through Post Bridge since shows a washed-out blank tile.
+The videos were always correct - only the cover was wrong.
 """
 import pathlib, base64, subprocess, time, shutil
 
