@@ -66,13 +66,20 @@ ROTATION LOG - check this before picking a clip:
     12/16        folder 5, bob cut 1L part 1   (7.26s; --end 3.6325 --y 0.64)
     12/21        folder 5, bob cut 1L part 2   (--start 3.6325 --y 0.64)
     12/29        folder 5, bob cut 1r          (under 7s, no split; --y 0.64)
+    12/30        folder 5, bob cut 1t part 1   (8.00s; --end 4.0 --y 0.64)
 
 STAY ON ONE CREATOR UNTIL HER CLIPS RUN OUT. Avi, 2026-11-23: "we can keep
 using same girl till it's exhausted."
 
 CURRENT CREATOR: folder 5, "bob cut". 1a, 1b and 1c are all spent, both
-halves each. 1i, 1L and 1r are spent. Next is 1t - probe
-it
+halves each. 1i, 1L and 1r are spent. 1t is HALF spent: part 1 went out 12/30, part 2
+(--start 4.0 --y 0.64) is built but unposted and is next - change the
+overlay line, it must not read as the same post twice.
+
+*** FOLDER 5 IS EXHAUSTED AFTER 1t PART 2. *** Avi needs to pick the next
+creator before that post ships, or there is nothing queued behind it. Per
+his rule (2026-11-xx) it is one creator at a time until the folder runs
+out, so this is the moment to choose. Probe each new clip
 before building, since most clips here have been over the 7s threshold. Only move
 to another creator when she has nothing left.
 
